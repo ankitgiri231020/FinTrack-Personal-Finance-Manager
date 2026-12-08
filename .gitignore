@@ -1,0 +1,11 @@
+# Sensitive Google credentials
+credentials.json
+token.json
+
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# database password etc
+.env
